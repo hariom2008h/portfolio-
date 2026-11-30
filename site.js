@@ -14,6 +14,22 @@
     });
   }
 
+  // Inline PDF preview (iframe loads only when opened)
+  document.querySelectorAll('.pdf-toggle').forEach(function (t) {
+    t.addEventListener('click', function () {
+      var item = t.closest('.pdf-item');
+      var box = item.querySelector('.pdf-preview');
+      var open = t.getAttribute('aria-expanded') === 'true';
+      if (!open) {
+        var f = box.querySelector('iframe');
+        if (!f.src) f.src = f.getAttribute('data-src');
+      }
+      t.setAttribute('aria-expanded', String(!open));
+      box.hidden = open;
+      item.classList.toggle('open', !open);
+    });
+  });
+
   // One-click "Copy Link" buttons
   function fallbackCopy(text) {
     var ta = document.createElement('textarea');
