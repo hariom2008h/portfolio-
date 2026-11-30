@@ -3,29 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  
-  <!-- Primary SEO Title & Meta Tags -->
-  <title>Hariom Singh (Hariom Bhadana) | Developer, Designer & Creator</title>
-  <meta name="title" content="Hariom Singh (Hariom Bhadana) | Developer, Designer & Creator" />
+  <title>Hariom Singh (Hariom Bhadana) | Developer, Designer &amp; Creator</title>
   <meta name="description" content="Official portfolio of Hariom Singh (Hariom Bhadana), an 18-year-old software developer, Android app creator (Shorts Blocker), UI/UX designer, and founder of ESECH from Rajasthan, India." />
   <meta name="keywords" content="Hariom Singh, Hariom Bhadana, hariombhadana, ESECH, ESECHBHADANA, Shorts Blocker Android App, Block-Scroll app, Hariom Singh developer, Hariom Bhadana Rajasthan, Web Developer India" />
   <meta name="author" content="Hariom Singh (Hariom Bhadana)" />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0a0e17" />
   <link rel="canonical" href="https://hariombhadana.in/" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-  <!-- Open Graph / Social Media Meta Tags -->
   <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Hariom Singh Bhadana" />
   <meta property="og:url" content="https://hariombhadana.in/" />
-  <meta property="og:title" content="Hariom Singh (Hariom Bhadana) | Developer & Designer" />
-  <meta property="og:description" content="Explore the projects, Android apps (Shorts Blocker), and web tools built by Hariom Singh (Hariom Bhadana)." />
+  <meta property="og:title" content="Hariom Singh (Hariom Bhadana) | Developer, Designer &amp; Creator" />
+  <meta property="og:description" content="Official portfolio of Hariom Singh (Hariom Bhadana), an 18-year-old software developer, Android app creator (Shorts Blocker), UI/UX designer, and founder of ESECH from Rajasthan, India." />
   <meta property="og:image" content="https://hariombhadana.in/file.png" />
-
-  <!-- Twitter Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Hariom Singh (Hariom Bhadana) | Developer & Designer" />
-  <meta name="twitter:description" content="Official portfolio of Hariom Singh (Hariom Bhadana) — Android & Web Developer from India." />
+  <meta name="twitter:title" content="Hariom Singh (Hariom Bhadana) | Developer, Designer &amp; Creator" />
+  <meta name="twitter:description" content="Official portfolio of Hariom Singh (Hariom Bhadana), an 18-year-old software developer, Android app creator (Shorts Blocker), UI/UX designer, and founder of ESECH from Rajasthan, India." />
   <meta name="twitter:image" content="https://hariombhadana.in/file.png" />
-
   <!-- JSON-LD Structured Data for Google & AI Models -->
   <script type="application/ld+json">
   {
@@ -66,557 +63,32 @@
     }
   }
   </script>
-
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  
-  <style>
-    :root {
-      --primary: #00c6ff;
-      --secondary: #0072ff;
-      --accent: #ff2d75;
-      --dark: #0a0e17;
-      --light: #ffffff;
-      --gray: rgba(255, 255, 255, 0.78);
-      --glass-bg: rgba(18, 24, 38, 0.65);
-      --glass-border: rgba(255, 255, 255, 0.14);
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #0a0e17;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, var(--primary), var(--secondary));
-      border-radius: 10px;
-    }
-
-    html, body {
-      min-height: 100%;
-      font-family: 'Poppins', sans-serif;
-      color: var(--light);
-      background-color: var(--dark);
-      overflow-x: hidden;
-      scroll-behavior: smooth;
-    }
-
-    video {
-      position: fixed;
-      top: 0;
-      left: 0;
-      min-width: 100%;
-      min-height: 100%;
-      object-fit: cover;
-      z-index: -2;
-    }
-
-    .overlay {
-      position: fixed;
-      top: 0; left: 0;
-      width: 100%;
-      height: 100%;
-      background: radial-gradient(circle at center, rgba(10, 14, 23, 0.65) 0%, rgba(5, 8, 15, 0.88) 100%);
-      z-index: -1;
-    }
-
-    .container {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-start;
-      padding: 50px 20px;
-      width: 100%;
-    }
-
-    .card {
-      background: var(--glass-bg);
-      border-radius: 24px;
-      padding: 45px 35px;
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid var(--glass-border);
-      text-align: center;
-      max-width: 880px;
-      width: 100%;
-      animation: fadeIn 0.9s ease forwards;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.2);
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(25px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* Profile Avatar with Glowing Ring */
-    .avatar-wrapper {
-      position: relative;
-      display: inline-block;
-      margin-bottom: 18px;
-    }
-
-    .profile-pic {
-      width: 155px;
-      height: 155px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid var(--primary);
-      padding: 4px;
-      background: rgba(0, 198, 255, 0.1);
-      transition: all 0.4s ease;
-      box-shadow: 0 0 25px rgba(0, 198, 255, 0.35);
-    }
-
-    .profile-pic:hover {
-      transform: scale(1.05) rotate(2deg);
-      border-color: var(--light);
-      box-shadow: 0 0 35px rgba(0, 198, 255, 0.65);
-    }
-
-    .status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(0, 198, 255, 0.12);
-      border: 1px solid rgba(0, 198, 255, 0.35);
-      padding: 5px 14px;
-      border-radius: 50px;
-      font-size: 0.82em;
-      color: var(--primary);
-      font-weight: 500;
-      margin-bottom: 12px;
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      background: #00ff88;
-      border-radius: 50%;
-      box-shadow: 0 0 8px #00ff88;
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(1.2); }
-    }
-
-    h1 {
-      font-size: 2.8em;
-      margin-bottom: 6px;
-      background: linear-gradient(135deg, #ffffff 10%, var(--primary) 60%, var(--secondary) 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-    }
-
-    .tagline {
-      font-size: 1.15em;
-      margin-bottom: 20px;
-      color: var(--primary);
-      font-weight: 500;
-      letter-spacing: 0.5px;
-    }
-
-    .bio-text {
-      font-size: 1.05em;
-      max-width: 680px;
-      margin: 0 auto 25px;
-      line-height: 1.7;
-      color: var(--gray);
-    }
-
-    .bio-text strong {
-      color: var(--light);
-    }
-
-    /* Social Icons */
-    .social-links {
-      display: flex;
-      justify-content: center;
-      margin: 20px 0 30px;
-      gap: 15px;
-    }
-
-    .social-link {
-      width: 48px;
-      height: 48px;
-      border-radius: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(255, 255, 255, 0.07);
-      color: var(--light);
-      font-size: 1.25em;
-      text-decoration: none;
-      transition: all 0.3s ease;
-      border: 1px solid rgba(255, 255, 255, 0.15);
-    }
-
-    .social-link:hover {
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      transform: translateY(-4px);
-      border-color: transparent;
-      box-shadow: 0 8px 20px rgba(0, 198, 255, 0.4);
-    }
-
-    /* Section Containers */
-    .info-box {
-      text-align: left;
-      margin-top: 28px;
-      background: rgba(255, 255, 255, 0.04);
-      padding: 25px;
-      border-radius: 18px;
-      border: 1px solid rgba(255, 255, 255, 0.09);
-      border-left: 4px solid var(--primary);
-      transition: all 0.3s ease;
-    }
-
-    .info-box:hover {
-      background: rgba(255, 255, 255, 0.06);
-      border-color: rgba(0, 198, 255, 0.3);
-      border-left: 4px solid var(--primary);
-    }
-
-    .info-box h2 {
-      font-size: 1.45em;
-      margin-bottom: 18px;
-      padding-bottom: 10px;
-      position: relative;
-      color: var(--light);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .info-box h2 i {
-      color: var(--primary);
-      font-size: 0.9em;
-    }
-
-    .info-box h2::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      bottom: 0;
-      width: 60px;
-      height: 3px;
-      border-radius: 3px;
-      background: linear-gradient(90deg, var(--primary), transparent);
-    }
-
-    /* About Grid Layout */
-    .about-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 12px;
-    }
-
-    .about-item {
-      background: rgba(0, 0, 0, 0.25);
-      padding: 12px 16px;
-      border-radius: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .about-item i {
-      font-size: 1.2em;
-      color: var(--primary);
-      background: rgba(0, 198, 255, 0.12);
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .about-item div span {
-      display: block;
-      font-size: 0.78em;
-      color: rgba(255, 255, 255, 0.55);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-
-    .about-item div strong {
-      font-size: 0.95em;
-      color: var(--light);
-      font-weight: 500;
-    }
-
-    /* Skills Chips */
-    .skills-container {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .skill-chip {
-      background: rgba(0, 198, 255, 0.12);
-      padding: 8px 16px;
-      border-radius: 50px;
-      font-size: 0.9em;
-      border: 1px solid rgba(0, 198, 255, 0.28);
-      transition: all 0.3s ease;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-weight: 500;
-    }
-
-    .skill-chip i {
-      color: var(--primary);
-    }
-
-    .skill-chip:hover {
-      background: rgba(0, 198, 255, 0.28);
-      transform: translateY(-3px);
-      box-shadow: 0 5px 15px rgba(0, 198, 255, 0.25);
-    }
-
-    /* Featured Project Showcase Card */
-    .project-showcase {
-      background: linear-gradient(145deg, rgba(0, 198, 255, 0.09) 0%, rgba(0, 114, 255, 0.04) 100%);
-      border: 1px solid rgba(0, 198, 255, 0.35);
-      border-radius: 16px;
-      padding: 24px;
-      margin-bottom: 24px;
-      position: relative;
-      overflow: hidden;
-      transition: all 0.35s ease;
-    }
-
-    .project-showcase:hover {
-      border-color: var(--primary);
-      box-shadow: 0 10px 30px rgba(0, 198, 255, 0.18);
-      transform: translateY(-2px);
-    }
-
-    .project-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-
-    .project-title {
-      font-size: 1.35em;
-      font-weight: 700;
-      color: var(--light);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .project-title i {
-      color: #3ddc84; /* Android Green accent */
-      font-size: 1.15em;
-    }
-
-    .project-badge {
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      color: var(--light);
-      font-size: 0.75em;
-      font-weight: 600;
-      padding: 4px 12px;
-      border-radius: 50px;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-    }
-
-    .project-desc {
-      font-size: 0.98em;
-      color: var(--gray);
-      line-height: 1.65;
-      margin-bottom: 16px;
-    }
-
-    /* Key Features Mini Grid inside Project */
-    .project-features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 10px;
-      margin-bottom: 18px;
-    }
-
-    .feature-pill {
-      background: rgba(0, 0, 0, 0.3);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 10px 13px;
-      border-radius: 10px;
-      font-size: 0.86em;
-      color: var(--light);
-      display: flex;
-      align-items: center;
-      gap: 9px;
-    }
-
-    .feature-pill i {
-      color: var(--primary);
-      font-size: 1em;
-    }
-
-    /* Tech Stack Tags for Project */
-    .tech-stack {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 20px;
-    }
-
-    .tech-tag {
-      font-size: 0.78em;
-      background: rgba(255, 255, 255, 0.08);
-      color: rgba(255, 255, 255, 0.9);
-      padding: 4px 11px;
-      border-radius: 6px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .project-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 22px;
-      border-radius: 50px;
-      color: white;
-      font-size: 0.95em;
-      text-decoration: none;
-      transition: all 0.3s ease;
-      cursor: pointer;
-      font-weight: 500;
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      box-shadow: 0 4px 15px rgba(0, 198, 255, 0.35);
-      border: none;
-    }
-
-    .btn-primary:hover {
-      background: linear-gradient(135deg, var(--secondary), var(--primary));
-      transform: translateY(-2px);
-      box-shadow: 0 8px 25px rgba(0, 198, 255, 0.55);
-    }
-
-    .btn-outline {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-    }
-
-    .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.15);
-      border-color: var(--light);
-      transform: translateY(-2px);
-    }
-
-    /* Other Achievements List */
-    .achievement-list {
-      list-style: none;
-      padding: 0;
-    }
-
-    .achievement-list li {
-      margin-bottom: 10px;
-      display: flex;
-      align-items: flex-start;
-      color: var(--gray);
-      font-size: 0.96em;
-      line-height: 1.6;
-    }
-
-    .achievement-list li::before {
-      content: "▹";
-      color: var(--primary);
-      font-weight: bold;
-      margin-right: 10px;
-      font-size: 1.2em;
-    }
-
-    footer {
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-      font-size: 0.9em;
-      color: var(--gray);
-      text-align: center;
-    }
-
-    /* Floating Animation */
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-8px); }
-    }
-
-    .floating {
-      animation: float 4s ease-in-out infinite;
-    }
-
-    /* Mobile Responsiveness */
-    @media (max-width: 768px) {
-      .container {
-        padding: 25px 14px;
-      }
-      .card {
-        padding: 30px 18px;
-      }
-      h1 {
-        font-size: 2.1em;
-      }
-      .tagline {
-        font-size: 1em;
-      }
-      .info-box {
-        padding: 18px;
-      }
-      .project-showcase {
-        padding: 18px;
-      }
-      .project-actions .btn {
-        width: 100%;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
-
-  <!-- Background Video -->
-  <video autoplay muted loop playsinline id="bgVideo">
-    <source src="bg.mp4" type="video/mp4" />
-    Your browser does not support HTML5 video.
+  <video autoplay muted loop playsinline preload="auto" id="bgVideo">
+    <source src="/bg.mp4" type="video/mp4" />
   </video>
   <div class="overlay"></div>
 
-  <!-- Main Content -->
-  <div class="container">
-    <main class="card">
-      
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="/"><img src="/logo.png" alt="Hariom Singh logo" width="40" height="40" /><span>Hariom Singh</span></a>
+      <ul class="nav-links">
+        <li><a href="/" aria-current="page">Home</a></li>
+        <li><a href="/resources">Resources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="card hero">
       <!-- Profile Avatar -->
       <div class="avatar-wrapper">
-        <img src="file.png" alt="Hariom Singh (Hariom Bhadana)" class="profile-pic floating" />
+        <img src="/file.png" alt="Hariom Singh (Hariom Bhadana)" class="profile-pic floating" />
       </div>
       
       <div>
@@ -646,6 +118,10 @@
         <a href="https://www.snapchat.com/" class="social-link" target="_blank" title="Snapchat">
           <i class="fab fa-snapchat"></i>
         </a>
+      </div>
+
+      <div class="project-actions" style="justify-content:center;">
+        <a href="/resources" class="btn btn-primary"><i class="fas fa-book-open"></i> Study Resources</a>
       </div>
 
       <!-- About Me Section -->
@@ -726,10 +202,10 @@
 
           <!-- Project Links -->
           <div class="project-actions">
-            <a href="https://hariom2008h.github.io/Shorts-blocker-pages/" target="_blank" class="btn btn-primary">
+            <a href="https://hariom2008h.github.io/Shorts-blocker-pages/" target="_blank" rel="noopener" class="btn btn-primary">
               <i class="fas fa-download"></i> Visit Official Page & Download APK
             </a>
-            <a href="https://github.com/hariom2008h" target="_blank" class="btn btn-outline">
+            <a href="https://github.com/hariom2008h" target="_blank" rel="noopener" class="btn btn-outline">
               <i class="fab fa-github"></i> View Source on GitHub
             </a>
           </div>
@@ -764,23 +240,9 @@
         © <span id="year"></span> <strong>HARIOM SINGH (HARIOM BHADANA)</strong>. All rights reserved. <br/>
         Crafted with <i class="fas fa-heart" style="color: var(--accent);"></i> in Rajasthan, India
       </footer>
+    </div>
+  </main>
 
-    </main>
-  </div>
-
-  <script>
-    // Update copyright year automatically
-    document.getElementById('year').textContent = new Date().getFullYear();
-    
-    // Pause background video when tab is inactive to save battery
-    document.addEventListener('visibilitychange', function() {
-      const video = document.getElementById('bgVideo');
-      if (document.hidden) {
-        video.pause();
-      } else {
-        video.play();
-      }
-    });
-  </script>
+  <script src="/site.js"></script>
 </body>
 </html>
